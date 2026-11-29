@@ -1,0 +1,72 @@
+{
+  "movement": {
+    "walkSpeed": 0.2,
+    "groundAcceleration": 0.05,
+    "friction": 0.82,
+    "stepLength": 4,
+    "airSpeedRatio": 0.7,
+    "airAcceleration": 0.1,
+    "airFriction": 0.1
+  },
+  "jump": {
+    "jumpPower": 37.433486,
+    "gravity": 95
+  },
+  "geography": {
+    "latitudeDegrees": 41.733,
+    "solarTimeHours": 14,
+    "solarDeclinationDegrees": 0,
+    "sunDistance": 750
+  },
+  "camera": {
+    "distance": 14,
+    "minimumDistance": 5,
+    "maximumDistance": 40,
+    "mouseSensitivity": 0.005,
+    "collisionPadding": 0.35
+  },
+  "lighting": {
+    "environmentDiffuseScale": 1,
+    "ambientColor": [0.65, 0.65, 0.7],
+    "hemisphericIntensity": 0.48,
+    "hemisphericDirection": [0.15, 1, 0.1],
+    "hemisphericDiffuse": [0.88, 0.94, 1],
+    "hemisphericGroundColor": [0.33, 0.3, 0.28],
+    "sunIntensity": 1.5,
+    "sunDiffuse": [1, 0.96, 0.9],
+    "sunSpecular": [1, 0.92, 0.7],
+    "sunTexture": "textures/sky/sun.jpg",
+    "shadowMapSize": 2048,
+    "shadowFrustumSize": 70,
+    "shadowBias": 0.0002,
+    "shadowNormalBias": 0.008,
+    "shadowMinZ": 0.5,
+    "shadowMaxZ": 120,
+    "sunDiscDiameter": 63,
+    "sunGlowIntensity": 0.65,
+    "sunGlowKernelSize": 96,
+    "groundTexture": "textures/images/grid2.png",
+    "groundTextureOpacity": 0.2,
+    "groundTextureMode": "repeat",
+    "groundTextureScale": 12
+    ,
+    "groundDiffuseColor": [0.38, 0.41, 0.47],
+    "groundSpecularColor": [0.14, 0.14, 0.16],
+    "groundSpecularPower": 24
+  },
+  "skybox": {
+    "mode": "cubemap",
+    "texture": "./qwantani_sunrise_puresky.jpg",
+    "faces": {
+      "right": "textures/sky/sky512_ft.png",
+      "left": "textures/sky/sky512_up.png",
+      "up": "textures/sky/sky512_rt.png",
+      "down": "textures/sky/sky512_bk.png",
+      "front": "textures/sky/sky512_dn.png",
+      "back": "textures/sky/sky512_lf.png"
+    },
+    "size": 4000,
+    "rotationDegrees": 90
+  },
+  "fpsCap": 144
+}

@@ -1,0 +1,44 @@
+{
+  "objects": [
+    {
+      "name": "BlueBlock",
+      "type": "block",
+      "isGroup": false,
+      "position": [6, 1, 0],
+      "size": [2, 2, 2],
+      "color": "#4287f5",
+      "castShadow": true,
+      "collision": true,
+      "receiveShadows": true
+    },
+    {
+      "name": "GroupedObjects",
+      "type": "group",
+      "isGroup": true,
+      "position": [-7, 0, 0],
+      "rotation": [0, 0, 0],
+      "children": [
+        {
+          "name": "GreenBlock",
+          "type": "block",
+          "isGroup": false,
+          "position": [0, 1, 0],
+          "size": [2, 2, 2],
+          "color": "#55aa66",
+          "castShadow": true,
+          "collision": true
+        },
+        {
+          "name": "GoldSphere",
+          "type": "sphere",
+          "isGroup": false,
+          "position": [0, 2.5, 0],
+          "size": [1, 1, 1],
+          "color": "#e6bb45",
+          "castShadow": false,
+          "collision": false
+        }
+      ]
+    }
+  ]
+}

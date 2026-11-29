@@ -1,0 +1,37 @@
+body {
+  margin: 0;
+  overflow: hidden;
+  background: #8ac5ee;
+}
+#renderCanvas {
+  display: block;
+  width: 100vw;
+  height: 100vh;
+  touch-action: none;
+}
+#fps-counter {
+  position: fixed;
+  z-index: 1;
+  bottom: 10px;
+  left: 10px;
+  color: #ffffff;
+  background: rgba(0, 0, 0, 0.5);
+  font-family: 'Verdana', sans-serif;
+  font-size: 14px;
+  padding: 6px 10px;
+  border-radius: 0px;
+  pointer-events: none;
+  user-select: none;
+}
+#startup-error {
+  position: fixed;
+  z-index: 2;
+  inset: 16px 16px auto;
+  padding: 12px 16px;
+  color: #fff;
+  background: #8b1e1e;
+  border-radius: 4px;
+  font: 14px/1.5 sans-serif;
+  white-space: pre-wrap;
+}
+
